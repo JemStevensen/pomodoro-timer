@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+pomodoro_config.json
+pomodoro_data.json
